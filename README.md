@@ -19,7 +19,7 @@ The SCR V-I characteristic consists of forward blocking, forward conduction and 
 # PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
 
-<img width="517" height="372" alt="image" src="https://github.com/user-attachments/assets/3f346aa8-dedf-4e9d-a139-6a4dd8f40739" />
+<img width="743" height="493" alt="image" src="https://github.com/user-attachments/assets/53f1e443-8594-4fa8-8ae8-e51167db0dbf" />
 
 
 # CIRCUIT CONNECTION
