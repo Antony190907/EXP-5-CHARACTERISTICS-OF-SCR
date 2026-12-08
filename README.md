@@ -25,11 +25,11 @@ SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
 # CIRCUIT CONNECTION
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG. Reference circuit diagram from the supplied lab record.
 
-<img width="582" height="292" alt="image" src="https://github.com/user-attachments/assets/c4c1677b-f109-4ef7-a715-27c583efde27" />
+<img width="767" height="410" alt="image" src="https://github.com/user-attachments/assets/158c706d-68db-44b6-a9eb-5d00355ad8e1" />
 
 # CHARACTERISTIC CURVE
 
-<img width="612" height="452" alt="image" src="https://github.com/user-attachments/assets/d6485d5e-9e42-4b2c-8bac-e8f766039a11" />
+<img width="1230" height="1567" alt="image" src="https://github.com/user-attachments/assets/06c63d08-5aa4-4883-ae46-7ef76bf5f3d1" />
 
 Plot VAK (V) on the X-axis and IAK (mA) on the Y-axis. The curve indicates the forward blocking region, forward breakover point, forward conduction region, holding current and reverse blocking region. Reference characteristic curve from the supplied lab record.
 
@@ -46,7 +46,7 @@ Plot VAK (V) on the X-axis and IAK (mA) on the Y-axis. The curve indicates the f
 
 # OBSERVATION / TABULATION
 
-<img width="452" height="503" alt="image" src="https://github.com/user-attachments/assets/cb19cb35-b802-4ef1-9aff-bb484448f874" />
+<img width="1115" height="1577" alt="image" src="https://github.com/user-attachments/assets/1aa317bc-552f-42af-b606-32cf9f2f03e9" />
 
 	
 # CALCULATIONS / GRAPH
